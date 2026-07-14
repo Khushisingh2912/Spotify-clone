@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Your favourite song is here</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png" alt="Spotify "> Spotify </li>
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="songList">
+         <h1>MY FAVOURITE PLAYLIST</h1> 
+            <div class="songItemContainer">
+            <div class="songItem">
+                <img src="cover/1.jpg" alt="1">
+                <span class="songName">Dil Ibadat</span>
+                <span class = "songlistPlay"><span class="timestamp">05:29<i id = "0" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/2.jpg" alt="2">
+                <span class="songName">Aaj Phir</span>
+                <span class = "songlistPlay"><span class="timestamp">04:21<i id = "1" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/3.jpg" alt="3">
+                <span class="songName">Tu Hi Haqeeqat</span>
+                <span class = "songlistPlay"><span class="timestamp">05:02<i id = "2" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/4.jpg" alt="4">
+                <span class="songName">Wajah Tum Ho</span>
+                <span class = "songlistPlay"><span class="timestamp">05:57<i id = "3" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/5.jpg" alt="5">
+                <span class="songName">Tum Ho Toh</span>
+                <span class = "songlistPlay"><span class="timestamp">05:18<i id = "4" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/6.jpg" alt="6">
+                <span class="songName">Kaise Hua</span>
+                <span class = "songlistPlay"><span class="timestamp">03:54<i id = "5" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/7.jpg" alt="7">
+                <span class="songName">Labon Ko</span>
+                <span class = "songlistPlay"><span class="timestamp">05:43<i id = "6" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/8.jpg" alt="8">
+                <span class="songName">Jaane Na Tu</span>
+                <span class = "songlistPlay"><span class="timestamp">03:10<i id = "7" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/9.jpg" alt="9">
+                <span class="songName">Pehla Pyaar</span>
+                <span class = "songlistPlay"><span class="timestamp">04:32<i id = "8" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songItem">
+                <img src="cover/10.jpg" alt="10">
+                <span class="songName">Tujhe Sochta Hoon</span>
+                <span class = "songlistPlay"><span class="timestamp">05:13<i id = "9" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+         </div> 
+        </div>
+        <div class="songBanner"></div>        
+    </div>
+    <div class="bottom">
+        <input type="range"  name="range" id="myProgressBar" min="0" value="0" max="100">
+        <div class="icons">
+            <!--fontawesome icons-->
+            <i class="fas fa-3x fa-step-backward" id="previous" ></i>
+            <i class="far fa-3x fa-play-circle" id="masterPlay"></i>
+            <i class="fas fa-3x fa-step-forward" id="next" ></i>
+        </div>
+        <div class="songInfo">
+            <img src="beat.gif" width="42px" alt="" id="gif"> <span id="masterSongName">Dil Ibadat</span>
+
+        </div>
+        
+    </div>  
+    <script src="script.js"></script> 
+</body>
+</html>
